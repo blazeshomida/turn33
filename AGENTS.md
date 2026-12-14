@@ -6,29 +6,9 @@ This repository is a React application starter built with Vite+, TanStack Start,
 
 The template is intentionally minimal and mostly unstyled. Keep starter code focused on durable app infrastructure, not example-app behavior. Placeholder route content, error UI, and not-found UI may stay plain unless the task explicitly asks for a UI pattern.
 
-This repository follows Blaze's engineering handbook for reusable coding, documentation, workflow, and release standards.
+## Shared engineering guidance
 
-Use this file for repository-specific instructions. Use the handbook as the canonical source for reusable standards unless this repository explicitly overrides them.
-
-## Handbook References
-
-Primary handbook:
-
-- Handbook: https://github.com/blazeshomida/handbook
-- Standards: https://github.com/blazeshomida/handbook/tree/main/standards
-- Templates: https://github.com/blazeshomida/handbook/tree/main/templates
-- TypeScript: https://github.com/blazeshomida/handbook/blob/main/standards/code/typescript.md
-
-Use the most relevant standard before making broad changes:
-
-- TypeScript Standard: https://github.com/blazeshomida/handbook/blob/main/standards/code/typescript.md
-- JavaScript Standard: https://github.com/blazeshomida/handbook/blob/main/standards/code/javascript.md
-- Code Documentation Standard: https://github.com/blazeshomida/handbook/blob/main/standards/code/documentation.md
-- Tooling Standard: https://github.com/blazeshomida/handbook/blob/main/standards/tooling.md
-- Commit Standard: https://github.com/blazeshomida/handbook/blob/main/standards/workflow/commits.md
-- Pull Request Standard: https://github.com/blazeshomida/handbook/blob/main/standards/workflow/pull-requests.md
-
-If internet access is unavailable, follow the critical rules in this file.
+Use this repository’s instructions, tooling configuration, and checked-in templates. Keep TypeScript strict, document public contracts and failure modes, and run the applicable local checks before review. Keep commits scoped and PRs focused. Existing release configuration and authorization requirements remain in force. No external reference is required to work on this project.
 
 ## Application Layout
 
@@ -247,7 +227,7 @@ The default social image path is a placeholder. Add the actual public image asse
 
 ## TypeScript Rules
 
-Follow the handbook TypeScript standard.
+Use the local TypeScript rules below.
 
 Repository-specific defaults:
 
@@ -309,7 +289,7 @@ Do not split CI into separate check/test/build steps unless workflow-level behav
 
 ## Testing And Checks
 
-Follow the handbook tooling standard.
+Use the checked-in tooling and the commands below.
 
 Use the smallest reliable check for the change:
 
@@ -370,7 +350,7 @@ If generated files need updating, use the repository's normal dev/build workflow
 
 ## Pull Requests
 
-Follow the handbook pull request standard.
+Follow the checked-in pull request template and local review rules.
 
 A good PR summary should include:
 
@@ -383,10 +363,7 @@ For UI changes, include screenshots or describe the visual difference.
 
 ## Commit Guidance
 
-Follow the handbook commit standards unless this repository explicitly overrides them.
-
-- Commit standards: https://github.com/blazeshomida/handbook/tree/main/standards/workflow
-- Templates: https://github.com/blazeshomida/handbook/tree/main/templates
+Follow the local commit format below.
 
 Keep commits scoped to one concern. Prefer documentation commits after implementation commits unless the documentation is needed to guide the implementation.
 

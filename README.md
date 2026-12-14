@@ -460,10 +460,6 @@ Relevant docs:
 - [TanStack Start: Hosting](https://tanstack.com/start/latest/docs/framework/react/guide/hosting)
 - [Nitro: Introduction](https://nitro.build/docs)
 
-## Handbook References
+## Engineering guidance
 
-This template follows Blaze's engineering handbook:
-
-- [Handbook](https://github.com/blazeshomida/handbook)
-- [Standards](https://github.com/blazeshomida/handbook/tree/main/standards)
-- [Templates](https://github.com/blazeshomida/handbook/tree/main/templates)
+See [AGENTS.md](AGENTS.md) for local engineering guidance and the checked-in templates and commands.
